@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FORMA — Bespoke Oak Cabinetry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-brand">FORMA</div>
+    <div class="loader-track">
+      <div id="loader-bar"></div>
+    </div>
+    <div id="loader-percent">0%</div>
+  </div>
+
+  <!-- Fixed Header -->
+  <header class="site-header">
+    <nav>
+      <span class="nav-logo">FORMA</span>
+      <ul class="nav-links">
+        <li><a href="#">Craft</a></li>
+        <li><a href="#">Collection</a></li>
+        <li><a href="#">Commission</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero: Standalone 100vh -->
+  <section class="hero-standalone" id="hero">
+    <span class="section-label">Est. 2004 / Bespoke Oak Joinery</span>
+    <h1 class="hero-heading">
+      <span class="word">Crafted</span>
+      <span class="word">for the</span>
+      <span class="word">way you</span>
+      <span class="word">live.</span>
+    </h1>
+    <p class="hero-tagline">Solid oak cabinetry. Made to order. Made to last.</p>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Canvas (fixed, full viewport) -->
+  <div class="canvas-wrap" id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- Dark overlay for stats -->
+  <div id="dark-overlay"></div>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap" id="marquee" data-scroll-speed="-22">
+    <div class="marquee-text">OAK &nbsp;·&nbsp; FORMA &nbsp;·&nbsp; SOLID WOOD &nbsp;·&nbsp; BESPOKE &nbsp;·&nbsp; HAND FINISHED &nbsp;·&nbsp; OAK &nbsp;·&nbsp; FORMA &nbsp;·&nbsp; SOLID WOOD &nbsp;·&nbsp; BESPOKE &nbsp;·&nbsp;</div>
+  </div>
+
+  <!-- Scroll Container -->
+  <div id="scroll-container">
+
+    <!-- Section 1: Craft -->
+    <section class="scroll-section section-content align-left"
+             data-enter="8" data-leave="22" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">001 / Craft</span>
+        <h2 class="section-heading">No shortcuts.<br>No veneers.</h2>
+        <p class="section-body">Every door, drawer, and shelf is cut from a single board of European oak. The grain you see is the wood you get — not a photograph of it.</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Form -->
+    <section class="scroll-section section-content align-right"
+             data-enter="24" data-leave="38" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">002 / Form</span>
+        <h2 class="section-heading">Every joint.<br>Intentional.</h2>
+        <p class="section-body">Concealed hinges. Soft-close mechanism. Shadow-gap reveals. The details that separate furniture from an object you live with.</p>
+      </div>
+    </section>
+
+    <!-- Section 3: Interior -->
+    <section class="scroll-section section-content align-left"
+             data-enter="40" data-leave="54" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">003 / Interior</span>
+        <h2 class="section-heading">Space made<br>meaningful.</h2>
+        <p class="section-body">Three adjustable shelves, solid-wood sides, and a finish that deepens with age. Inside and out, the standard holds.</p>
+      </div>
+    </section>
+
+    <!-- Section 4: Stats (dark overlay) -->
+    <section class="scroll-section section-stats"
+             data-enter="56" data-leave="72" data-animation="stagger-up">
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-value="20" data-decimals="0">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Years of craft</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="100" data-decimals="0">0</span>
+          <span class="stat-suffix">%</span>
+          <span class="stat-label">Solid oak</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="48" data-decimals="0">0</span>
+          <span class="stat-suffix">hr</span>
+          <span class="stat-label">Quote turnaround</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA: Persist -->
+    <section class="scroll-section section-cta align-right"
+             data-enter="78" data-leave="95" data-animation="clip-reveal" data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">Commission</span>
+        <h2 class="section-heading">Begin your<br>commission.</h2>
+        <p class="section-body">Tell us your space. We'll handle the rest — from first sketch to final fit.</p>
+        <a href="#" class="cta-button">Start a conversation</a>
+      </div>
+    </section>
+
+  </div><!-- /scroll-container -->
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
